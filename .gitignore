@@ -1,0 +1,14 @@
+# Power BI temp files
+*.tmp
+*.log
+*.bak
+
+# Mac system files
+.DS_Store
+
+# Python / VS Code (just in case)
+__pycache__/
+.vscode/
+
+# Large cache files
+*.cache
